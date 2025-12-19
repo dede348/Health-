@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HealthWise Assistant",
+  "description": "A compassionate healthcare information assistant that simplifies complex medical concepts into easy-to-understand language for educational purposes.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
